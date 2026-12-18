@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyVideo MPV 播放器联动 — 隐私政策 / Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Microsoft YaHei UI", "Segoe UI", sans-serif;
+      background: #0f1117; color: #e5e7eb; line-height: 1.75;
+    }
+    .wrap {
+      max-width: 780px; margin: 0 auto;
+      background: #161922; border: 1px solid #262b38; border-radius: 14px;
+      padding: 36px 40px; box-shadow: 0 12px 36px rgba(0,0,0,0.4);
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: #fff; }
+    h2 { margin: 28px 0 10px; font-size: 17px; color: #ffd233; border-bottom: 1px solid #262b38; padding-bottom: 6px; }
+    .meta { color: #9ca3af; font-size: 13px; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    code { background: #232836; padding: 2px 6px; border-radius: 4px; color: #f8fafc; font-size: 13px; }
+    .divider { border: 0; border-top: 1px solid #262b38; margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>MyVideo — MPV 本地播放器联动 · 隐私政策</h1>
+    <div class="meta">生效日期：2026-12-18 &nbsp;|&nbsp; 适用版本：v1.2.0 及以上</div>
+
+    <h2>1. 核心承诺：100% 本地运行，零数据上传</h2>
+    <p>MyVideo 浏览器扩展仅用于在用户本机将网页中的视频流地址转发至用户自行安装的本地 <strong>MPV 播放器</strong>（通过本机回环地址 <code>127.0.0.1</code> 与浏览器原生消息通道 <code>Native Messaging</code>）。</p>
+    <ul>
+      <li>本扩展<strong>不收集、不存储、不上传</strong>任何个人身份信息、浏览历史、账号密码或观看记录至任何开发者服务器或第三方服务器。</li>
+      <li>用户自定义的站点白名单、排除名单与偏好设置仅保存在本机浏览器的 <code>chrome.storage.local</code> 中。</li>
+    </ul>
+
+    <h2>2. 权限使用说明</h2>
+    <ul>
+      <li><code>webRequest</code> &amp; <code>&lt;all_urls&gt;</code>：仅在浏览器本机识别当前标签页加载的视频媒体流（如 HLS / MP4 / DASH）及配套请求头，不会修改网页内容或向外部发送数据。</li>
+      <li><code>cookies</code>：仅在用户主动触发播放需要登录鉴权的媒体流时，将对应域名的 Cookie 转发给本机 <code>127.0.0.1</code> 的 MPV 播放器以便正常读取，绝不上传至任何远程服务器。</li>
+      <li><code>tabs</code> &amp; <code>scripting</code>：用于在用户点击播放时获取当前页标题、选集按钮以及暂停网页自带播放器，避免双重出声。</li>
+      <li><code>nativeMessaging</code>：用于按需自动唤醒并通信本机安装的 <code>MyVideoBridge.exe</code> 桥接程序，关闭浏览器与播放器后自动退出。</li>
+      <li><code>storage</code> &amp; <code>alarms</code>：用于保存用户的本地配置及维持与本机桥接的选集联动。</li>
+    </ul>
+
+    <h2>3. 第三方服务与联系方式</h2>
+    <p>本扩展不包含任何广告、统计 SDK 或第三方追踪代码。如有隐私或使用问题，请联系开发者邮箱：<a href="mailto:3605658356@qq.com">3605658356@qq.com</a>。</p>
+
+    <hr class="divider" />
+
+    <h1>Privacy Policy (English)</h1>
+    <div class="meta">Effective Date: 2026-12-18 &nbsp;|&nbsp; Version: 1.2.0+</div>
+
+    <h2>1. Local-Only Architecture</h2>
+    <p>MyVideo is a local browser-to-MPV companion extension. All detected media URLs, playback controls, and optional site cookies are transmitted exclusively to the user's own local machine (<code>127.0.0.1</code> and browser <code>Native Messaging</code>). We do <strong>not</strong> collect, transmit, sell, or store any user data on external servers.</p>
+
+    <h2>2. Permission Usage</h2>
+    <ul>
+      <li><code>webRequest</code> &amp; <code>&lt;all_urls&gt;</code>: Detect active HTML5 / HLS / MP4 media streams locally in the user's browser tab.</li>
+      <li><code>cookies</code>: Pass domain-scoped cookies exclusively to the local MPV player so authenticated media streams can play locally without 403 errors.</li>
+      <li><code>tabs</code> &amp; <code>scripting</code>: Read the active tab title/episode controls and pause the embedded web player when handing off playback to MPV.</li>
+      <li><code>nativeMessaging</code>: Launch and communicate with the user's local <code>MyVideoBridge.exe</code> helper on demand.</li>
+      <li><code>storage</code> &amp; <code>alarms</code>: Persist user preferences locally in <code>chrome.storage.local</code>.</li>
+    </ul>
+
+    <h2>3. Contact</h2>
+    <p>If you have questions regarding this policy or the extension, please contact the developer at <a href="mailto:3605658356@qq.com">3605658356@qq.com</a>.</p>
+  </div>
+</body>
+</html>
