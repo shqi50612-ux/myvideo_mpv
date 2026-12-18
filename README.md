@@ -32,7 +32,7 @@
 
 ## 📦 快速安装（两步即用）
 
-1. **安装浏览器扩展**：在 **Microsoft Edge 扩展商店** 搜索安装 `MyVideo — MPV 本地播放器联动`（审核上架后将在此补充直达链接）。
+1. **安装浏览器扩展**：点击前往 **[Microsoft Edge 扩展商店一键安装](https://microsoftedge.microsoft.com/addons/detail/kinejeamipogolilbmgnoigepngodaii)**。
 2. **安装本机配套组件**：前往本仓库右侧 **[Releases](https://github.com/shqi50612-ux/myvideo_mpv/releases)** 下载最新版 `MyVideo_Setup_v1.2.0.exe` 并双击安装（内置 Go 原生桥接与精简版 MPV，自动完成注册，无需额外配置环境）。
 
 安装完成后，打开任意视频网页点击扩展图标即可一键在 MPV 中播放。
